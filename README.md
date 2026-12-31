@@ -97,7 +97,7 @@ Aspiring Data Analyst | MIS Reporting | Advanced Excel | Power BI | SQL
 
 ![Attrition Analysis](Dashboard/Dashboard_Screenshot.png)
 
-
 ###  Report
 
-![Executive Dashboard]([Images/Executive_Dashboard.png])
+![Attrition Analysis](Dashboard/Report.png)
+
