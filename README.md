@@ -43,6 +43,26 @@ The project transforms raw employee attendance records into structured MIS repor
 - **Data Quality Report:** Attendance data quality monitoring.
 - **Dashboard:** Interactive HR attendance and leave dashboard.
 
+```text
+
+Attendance-and-Leave-Management-Analysis/
+│
+├── README.md
+│
+├── Dataset/
+│   └── Attendance_Leave_Dataset.xlsx
+│
+├── Reports/
+│   └── Attendance_Leave_Reporting_Project.xlsx
+│
+├── Dashboard/
+│   └── Dashboard_Screenshot.png
+│
+└── Insights/
+    └── Key_Business_Insights.md
+
+```
+
 ## 📊 Dashboard Highlights
 
 The dashboard includes six visualisations:
