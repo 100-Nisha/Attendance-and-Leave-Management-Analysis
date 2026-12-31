@@ -95,8 +95,7 @@ Aspiring Data Analyst | MIS Reporting | Advanced Excel | Power BI | SQL
 
 ###  Executive Dashboard
 
-![Executive Dashboard]([https://github.com/100-Nisha/Attendance-and-Leave-Management-Analysis/blob/main/Dashboard/Dashboard_Screenshot.png?raw=true])
-
+![Executive Dashboard]([Dashboard/Dashboard_Screenshot.png])
 ###  Report
 
 ![Executive Dashboard]([Images/Executive_Dashboard.png])
