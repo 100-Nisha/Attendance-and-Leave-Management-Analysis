@@ -56,10 +56,7 @@ Attendance-and-Leave-Management-Analysis/
 │   └── Attendance_Leave_Reporting_Project.xlsx
 │
 ├── Dashboard/
-│   └── Dashboard_Screenshot.png
-│
-└── Insights/
-    └── Key_Business_Insights.md
+   └── Dashboard_Screenshot.png
 
 ```
 
