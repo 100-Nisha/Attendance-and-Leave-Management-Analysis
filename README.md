@@ -90,3 +90,10 @@ Aspiring Data Analyst | MIS Reporting | Advanced Excel | Power BI | SQL
 [LinkedIn](https://www.linkedin.com/in/nisha-borse-27m/)
 
 [GitHub](https://github.com/100-Nisha)
+
+## 📸 Dashboard Screenshots
+
+###  Executive Dashboard
+
+![Executive Dashboard](Images/Executive_Dashboard.png)
+
