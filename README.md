@@ -95,5 +95,8 @@ Aspiring Data Analyst | MIS Reporting | Advanced Excel | Power BI | SQL
 
 ###  Executive Dashboard
 
-![Executive Dashboard](Images/Executive_Dashboard.png)
+![Executive Dashboard]([Images/Executive_Dashboard.png])
 
+###  Report
+
+![Executive Dashboard]([Images/Executive_Dashboard.png])
